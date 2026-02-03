@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-03 14:15:11",
+    "timestamp_iso": "2026-02-03T14:15:11.267549",
+    "scan_duration_seconds": 45,
+    "model": "FacePhys.rlap",
+    "version": "1.0"
+  },
+  "vitals": {
+    "heart_rate": {
+      "value": 59.9,
+      "unit": "BPM",
+      "status": "LOW"
+    },
+    "signal_quality": {
+      "value": 0.557,
+      "percentage": 55.7,
+      "status": "FAIR"
+    },
+    "breathing_rate": {
+      "value": 20.4,
+      "unit": "breaths/min",
+      "status": "HIGH"
+    }
+  },
+  "hrv": {
+    "time_domain": {
+      "sdnn": {
+        "value": 138.3,
+        "unit": "ms",
+        "status": "HIGH"
+      },
+      "rmssd": {
+        "value": 113.5,
+        "unit": "ms",
+        "status": "HIGH"
+      },
+      "pnn50": {
+        "value": 0.7,
+        "unit": "%",
+        "status": "LOW"
+      }
+    },
+    "nonlinear": {},
+    "respiratory": {
+      "breathing_rate_mean": {
+        "value": 20.4,
+        "unit": "breaths/min"
+      },
+      "breathing_rate_sd": {
+        "value": 5.1,
+        "unit": "breaths/min"
+      },
+      "breathing_rate_cv": 0.247,
+      "stability": "variable",
+      "breath_cycles_detected": 7
+    },
+    "rr_intervals": {
+      "count": 28,
+      "values": [
+        639.3333333333335,
+        862.6666666666661,
+        845.3333333333328,
+        1044.6666666666667,
+        794.0000000000007,
+        547.6666666666669,
+        1080.3333333333342,
+        915.6666666666656,
+        901.000000000003,
+        1110.0000000000023,
+        945.6666666666667,
+        975.6666666666661,
+        852.3333333333351,
+        955.6666666666654,
+        1042.3333333333364,
+        1098.999999999997,
+        1000.0,
+        1036.3333333333344,
+        988.9999999999986,
+        943.9999999999978,
+        939.3333333333354,
+        1033.3333333333335,
+        958.6666666666663,
+        891.3333333333336,
+        1099.000000000001,
+        667.6666666666657,
+        768.6666666666648,
+        933.3333333333334
+      ],
+      "unit": "seconds"
+    }
+  },
+  "stress_analysis": {
+    "sympathovagal_balance": {
+      "value": 0.947,
+      "description": "ln(SDNN) / ln(RMSSD) ratio"
+    },
+    "stress_level": "low",
+    "stress_description": "Relaxed state, parasympathetic dominance",
+    "components": {
+      "sdnn": 140.8,
+      "rmssd": 185.9
+    }
+  },
+  "advanced_metrics": {
+    "ultra_short_hrv": {
+      "sdnn": 140.8,
+      "rmssd": 185.9,
+      "pnn50": 74.1,
+      "recording_class": "ultra-short"
+    }
+  },
+  "ai_health_report": {
+    "generated_at": "2026-02-03T14:15:11.267549",
+    "report_text": "============================================================\nCOMPREHENSIVE HEALTH ANALYSIS REPORT\n============================================================\n\n📊 SIGNAL QUALITY ASSESSMENT\n------------------------------------------------------------\nSignal Quality: 55.7% - GOOD\n✓ The scan quality is good. Results are reliable with minor variations possible.\n\n💓 HEART RATE ANALYSIS\n------------------------------------------------------------\nHeart Rate: 59.9 BPM\nStatus: LOW (Bradycardia)\nYour resting heart rate is below normal. This could indicate:\n  • High cardiovascular fitness (if you're an athlete)\n  • Certain medications or medical conditions\n  • Consult a healthcare provider if you experience dizziness or fatigue\n\n📈 HEART RATE VARIABILITY (HRV) ANALYSIS\n------------------------------------------------------------\nHRV measures the variation in time between heartbeats and reflects\nyour autonomic nervous system's ability to adapt to stress.\n\nSDNN (Standard Deviation): 138.3 ms\n  Status: HIGH - Indicates excellent HRV\n  • Reflects strong cardiovascular health and adaptability\n  • Your body is well-adapted to handle stress\n\nRMSSD (Parasympathetic Activity): 113.5 ms\n  Status: HIGH - Strong parasympathetic activity\n  • Your body is in a relaxed, recovery-focused state\n  • Excellent for recovery and stress resilience\n\npNN50 (Beat-to-Beat Variability): 0.7%\n  Status: LOW - Reduced short-term variability\n  • May indicate sympathetic dominance (stress response)\n\n🧠 STRESS & AUTONOMIC BALANCE ANALYSIS\n------------------------------------------------------------\nStress Level: LOW\nSympathovagal Balance: 0.95\n\n✓ RELAXED STATE - Parasympathetic Dominance\nYour body is in a calm, recovery-focused state:\n  • Your 'rest and digest' system is active\n  • Ideal for healing, recovery, and restoration\n  • Good sleep quality is likely\n  • Maintain this state with regular relaxation practices\n\n🫁 RESPIRATORY ANALYSIS\n------------------------------------------------------------\nBreathing Rate: 20.4 breaths/minute\nStatus: ELEVATED - Rapid breathing pattern\n  • May indicate anxiety, stress, or recent activity\n  • Practice slow, controlled breathing to reduce stress\n\nBreathing Stability: VARIABLE\n  ⚠ Your breathing shows some variability\n  • May indicate stress or irregular breathing patterns\n  • Practice controlled breathing exercises\n\n🎯 OVERALL HEALTH INTERPRETATION\n------------------------------------------------------------\n✓ Positive Indicators:\n  • Healthy overall HRV\n  • Good parasympathetic activity\n  • Healthy stress levels\n\n⚠ Areas for Attention:\n  • Heart rate outside normal range\n\n📋 RECOMMENDATIONS:\nYour overall health appears good with some areas for improvement.\nFocus on the specific recommendations above. Consider:\n  • Regular stress management practices\n  • Adequate sleep (7-9 hours per night)\n  • Regular physical activity\n  • Balanced nutrition and hydration\n\n============================================================\nDISCLAIMER: This report is for informational purposes only and\nshould not replace professional medical advice. Consult a healthcare\nprovider for medical concerns or before making health decisions.\n============================================================",
+    "disclaimer": "This report is AI-generated for informational purposes only. Not a substitute for professional medical advice."
+  }
+}
